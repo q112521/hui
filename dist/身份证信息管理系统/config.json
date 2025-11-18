@@ -1,0 +1,8 @@
+{
+    "ws_host": "116.255.132.252",
+    "ws_port": 9000,
+    "settings": {
+        "enable_sync": true,
+        "server_implementation": "websocket_server"
+    }
+}

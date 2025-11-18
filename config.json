@@ -1,0 +1,8 @@
+{
+    "ws_host": "wsws.iepose.cn",
+    "ws_port": 80,
+    "settings": {
+        "enable_sync": true,
+        "server_implementation": "websocket_server"
+    }
+}

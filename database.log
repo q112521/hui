@@ -1,0 +1,13 @@
+2025-03-29 16:34:25,010 [DEBUG] [DatabaseManager] Starting new HTTPS connection (1): www.baidu.com:443
+2025-03-29 16:34:25,148 [DEBUG] [DatabaseManager] https://www.baidu.com:443 "GET / HTTP/1.1" 200 None
+2025-03-29 16:34:25,188 [INFO] [DatabaseManager] 正在启动应用...
+2025-03-29 16:34:25,205 [ERROR] [DatabaseManager] 启动应用时出错: DatabaseManager.__init__() missing 5 required positional arguments: 'host', 'port', 'user', 'password', and 'database'
+2025-03-29 16:34:45,890 [DEBUG] [DatabaseManager] Starting new HTTPS connection (1): www.baidu.com:443
+2025-03-29 16:34:46,009 [DEBUG] [DatabaseManager] https://www.baidu.com:443 "GET / HTTP/1.1" 200 None
+2025-03-29 16:34:46,045 [INFO] [DatabaseManager] 正在启动应用...
+2025-03-29 16:34:46,061 [ERROR] [DatabaseManager] 启动应用时出错: DatabaseManager.__init__() missing 5 required positional arguments: 'host', 'port', 'user', 'password', and 'database'
+2025-03-29 16:39:33,372 [DEBUG] [DatabaseManager] Starting new HTTPS connection (1): www.baidu.com:443
+2025-03-29 16:39:33,742 [DEBUG] [DatabaseManager] https://www.baidu.com:443 "GET / HTTP/1.1" 200 None
+2025-03-29 16:39:33,780 [INFO] [DatabaseManager] 正在启动应用...
+2025-03-29 16:39:33,793 [ERROR] [DatabaseManager] 初始化数据库管理器失败: DatabaseManager.__new__() got an unexpected keyword argument 'host'
+2025-03-29 16:39:33,794 [ERROR] [DatabaseManager] 启动应用时出错: DatabaseManager.__new__() got an unexpected keyword argument 'host'

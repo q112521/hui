@@ -1,0 +1,25 @@
+{
+    "websocket": {
+        "host": "localhost",
+        "port": 9000,
+        "reconnect_interval": 5000,
+        "ping_interval": 30000
+    },
+    "logging": {
+        "level": "INFO",
+        "file": {
+            "enabled": true,
+            "websocket_server": "websocket_server.log",
+            "websocket_client": "websocket_client.log",
+            "main_window": "main_window.log"
+        },
+        "console": {
+            "enabled": true
+        }
+    },
+    "ui": {
+        "status_messages": {
+            "timeout": 5000
+        }
+    }
+} 

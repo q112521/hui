@@ -1,0 +1,16 @@
+2025-04-02 16:19:37,891 - INFO - === 身份证信息管理系统 v1.0.0 打包程序 ===
+2025-04-02 16:19:37,912 - INFO - 平台: Windows 10
+2025-04-02 16:19:37,912 - INFO - Python版本: 3.11.9
+2025-04-02 16:19:37,912 - INFO - 清理之前的构建...
+2025-04-02 16:19:37,912 - INFO - 已删除文件: C:\Users\stoon\333\身份证信息管理系统.spec
+2025-04-02 16:19:37,913 - INFO - 开始构建可执行文件...
+2025-04-02 16:19:37,913 - WARNING - 图标文件不存在: C:\Users\stoon\333\src\ui\resources\icon.ico
+2025-04-02 16:19:37,913 - INFO - 执行命令: pyinstaller --noconfirm --onedir --windowed --name 身份证信息管理系统 --add-data src;src --hidden-import pymysql --hidden-import websockets --hidden-import websockets.legacy --hidden-import websockets.legacy.auth --hidden-import websockets.legacy.client --hidden-import websockets.legacy.server --hidden-import PIL.Image --hidden-import PyQt5.QtCore --hidden-import PyQt5.QtWidgets --hidden-import PyQt5.QtGui --hidden-import logging.handlers --hidden-import json --hidden-import asyncio --hidden-import uuid --hidden-import concurrent.futures --hidden-import re run.py
+2025-04-02 16:20:00,229 - INFO - PyInstaller构建完成
+2025-04-02 16:20:00,230 - INFO - 复制额外文件...
+2025-04-02 16:20:00,231 - INFO - 创建目录: C:\Users\stoon\333\dist\身份证信息管理系统\screenshots
+2025-04-02 16:20:00,232 - INFO - 已复制配置文件: C:\Users\stoon\333\config.json
+2025-04-02 16:20:00,233 - INFO - 已创建README文件: C:\Users\stoon\333\dist\身份证信息管理系统\README.txt
+2025-04-02 16:20:00,233 - INFO - 创建ZIP归档...
+2025-04-02 16:20:07,159 - INFO - ZIP归档已创建: C:\Users\stoon\333\身份证信息管理系统_v1.0.0_20250402_162000.zip
+2025-04-02 16:20:07,159 - INFO - 打包完成! 可执行文件位于: C:\Users\stoon\333\dist\身份证信息管理系统\身份证信息管理系统.exe
