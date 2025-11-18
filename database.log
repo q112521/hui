@@ -1,13 +1,14 @@
 2025-03-29 16:34:25,010 [DEBUG] [DatabaseManager] Starting new HTTPS connection (1): www.baidu.com:443
 2025-03-29 16:34:25,148 [DEBUG] [DatabaseManager] https://www.baidu.com:443 "GET / HTTP/1.1" 200 None
-2025-03-29 16:34:25,188 [INFO] [DatabaseManager] ÕýÔÚÆô¶¯Ó¦ÓÃ...
-2025-03-29 16:34:25,205 [ERROR] [DatabaseManager] Æô¶¯Ó¦ÓÃÊ±³ö´í: DatabaseManager.__init__() missing 5 required positional arguments: 'host', 'port', 'user', 'password', and 'database'
+2025-03-29 16:34:25,188 [INFO] [DatabaseManager] ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¦ï¿½ï¿½...
+2025-03-29 16:34:25,205 [ERROR] [DatabaseManager] ï¿½ï¿½ï¿½ï¿½Ó¦ï¿½ï¿½Ê±ï¿½ï¿½ï¿½ï¿½: DatabaseManager.__init__() missing 5 required positional arguments: 'host', 'port', 'user', 'password', and 'database'
 2025-03-29 16:34:45,890 [DEBUG] [DatabaseManager] Starting new HTTPS connection (1): www.baidu.com:443
 2025-03-29 16:34:46,009 [DEBUG] [DatabaseManager] https://www.baidu.com:443 "GET / HTTP/1.1" 200 None
-2025-03-29 16:34:46,045 [INFO] [DatabaseManager] ÕýÔÚÆô¶¯Ó¦ÓÃ...
-2025-03-29 16:34:46,061 [ERROR] [DatabaseManager] Æô¶¯Ó¦ÓÃÊ±³ö´í: DatabaseManager.__init__() missing 5 required positional arguments: 'host', 'port', 'user', 'password', and 'database'
+2025-03-29 16:34:46,045 [INFO] [DatabaseManager] ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¦ï¿½ï¿½...
+2025-03-29 16:34:46,061 [ERROR] [DatabaseManager] ï¿½ï¿½ï¿½ï¿½Ó¦ï¿½ï¿½Ê±ï¿½ï¿½ï¿½ï¿½: DatabaseManager.__init__() missing 5 required positional arguments: 'host', 'port', 'user', 'password', and 'database'
 2025-03-29 16:39:33,372 [DEBUG] [DatabaseManager] Starting new HTTPS connection (1): www.baidu.com:443
 2025-03-29 16:39:33,742 [DEBUG] [DatabaseManager] https://www.baidu.com:443 "GET / HTTP/1.1" 200 None
-2025-03-29 16:39:33,780 [INFO] [DatabaseManager] ÕýÔÚÆô¶¯Ó¦ÓÃ...
-2025-03-29 16:39:33,793 [ERROR] [DatabaseManager] ³õÊ¼»¯Êý¾Ý¿â¹ÜÀíÆ÷Ê§°Ü: DatabaseManager.__new__() got an unexpected keyword argument 'host'
-2025-03-29 16:39:33,794 [ERROR] [DatabaseManager] Æô¶¯Ó¦ÓÃÊ±³ö´í: DatabaseManager.__new__() got an unexpected keyword argument 'host'
+2025-03-29 16:39:33,780 [INFO] [DatabaseManager] ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ó¦ï¿½ï¿½...
+2025-03-29 16:39:33,793 [ERROR] [DatabaseManager] ï¿½ï¿½Ê¼ï¿½ï¿½ï¿½ï¿½ï¿½Ý¿ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Ê§ï¿½ï¿½: DatabaseManager.__new__() got an unexpected keyword argument 'host'
+2025-03-29 16:39:33,794 [ERROR] [DatabaseManager] ï¿½ï¿½ï¿½ï¿½Ó¦ï¿½ï¿½Ê±ï¿½ï¿½ï¿½ï¿½: DatabaseManager.__new__() got an unexpected keyword argument 'host'
+02303032030

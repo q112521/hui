@@ -16,7 +16,7 @@
 - Python 3.8或更高版本（仅开发和手动运行时需要）
 - MySQL数据库服务器
 
-## 安装方法14512313213
+## 安装方法
 
 ### 方法一：直接运行可执行文件（推荐）
 
@@ -50,7 +50,6 @@ python build.py
 
 ### 方法三：直接使用PyInstaller
 
-1513
 ```bash
 pip install pyinstaller
 pyinstaller --noconfirm --onedir --windowed --name="身份证信息管理系统" --add-data="src;src" --hidden-import=pymysql --hidden-import=websockets --hidden-import=PIL.Image run.py
